@@ -10,7 +10,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder, ReplyKeyboardBuilder
 import google.generativeai as genai
 
 # --- КОНФИГУРАЦИЯ ---
-TELEGRAM_TOKEN = "ТВОЙ_ТЕЛЕГРАМ_ТОКЕН"  # Замените на токен вашего бота от @BotFather
+TELEGRAM_TOKEN = "5997054925:AAH9JGGt4mTIg3IhU7vjTKTysgAGqe2PX-M"  # Замените на токен вашего бота от @BotFather
 GEMINI_API_KEY = "AIzaSyALaaIZgN6k3QIb9fpv5ZGOPPyjQIlPisM"  # Ваш API ключ Gemini
 
 # Инициализация Gemini
